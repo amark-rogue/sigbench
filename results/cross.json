@@ -1,0 +1,809 @@
+{
+ "chromium": {
+  "ecdsa-p256": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-p384": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-p521": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-k1": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "schnorr-k1": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ed25519": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "tweetnacl-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ed448": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-2048": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-3072": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-4096": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-2048": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-3072": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-4096": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "bls12381": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "bls12381-agg100": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa44": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa65": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa87": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-sha2-128s": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-sha2-128f": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-shake-128s": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-shake-128f": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon512": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon1024": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon512-padded": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon1024-padded": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  }
+ },
+ "firefox": {
+  "ecdsa-p256": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-p384": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-p521": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-k1": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "schnorr-k1": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ed25519": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "tweetnacl-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ed448": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-2048": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-3072": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-4096": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-2048": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-3072": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-4096": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "bls12381": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "bls12381-agg100": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa44": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa65": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa87": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-sha2-128s": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-sha2-128f": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-shake-128s": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-shake-128f": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon512": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon1024": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon512-padded": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon1024-padded": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  }
+ },
+ "webkit": {
+  "ecdsa-p256": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-p384": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-p521": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ecdsa-k1": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "schnorr-k1": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ed25519": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "tweetnacl-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "ed448": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-2048": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-3072": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pss-4096": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-2048": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-3072": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "rsa-pkcs1-4096": {
+   "webcrypto": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "bls12381": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "bls12381-agg100": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa44": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa65": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "mldsa87": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-sha2-128s": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-sha2-128f": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-shake-128s": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "slhdsa-shake-128f": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon512": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon1024": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon512-padded": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  },
+  "falcon1024-padded": {
+   "noble-js": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   },
+   "liboqs-wasm": {
+    "nodeToBrowser": true,
+    "browserToNode": true,
+    "ok": true
+   }
+  }
+ }
+}

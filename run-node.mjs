@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import {allImpls} from './src/node-impls.mjs';
+import {runAll, envInfo} from './src/core.mjs';
+const vectors = JSON.parse(fs.readFileSync('vectors.json', 'utf8'));
+const quick = process.argv.includes('--quick');
+const only = process.argv.find(a => a.startsWith('--only='))?.slice(7).split(',');
+const res = await runAll({impls: allImpls, vectors, only, opts: quick ? {verifyMs: 150, verifyRuns: 2, batchMs: 100, signMs: 100, signRuns: 1} : {}, log: m => console.error(m)});
+res.env = {...(await envInfo()), cpu: os.cpus()[0].model, cores: os.cpus().length, v8: process.versions.v8};
+fs.mkdirSync('results', {recursive: true});
+fs.writeFileSync('results/node.json', JSON.stringify(res, null, 1));
+console.error('done', res.rows.length, 'rows,', res.skipped.length, 'skipped');

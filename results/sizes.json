@@ -1,0 +1,141 @@
+{
+ "ecdsa-p256/noble-js": {
+  "min": 40737,
+  "gz": 15482
+ },
+ "ecdsa-p384/noble-js": {
+  "min": 43865,
+  "gz": 16904
+ },
+ "ecdsa-p521/noble-js": {
+  "min": 44075,
+  "gz": 17015
+ },
+ "ecdsa-k1/noble-js": {
+  "min": 41540,
+  "gz": 15859
+ },
+ "schnorr-k1/noble-js": {
+  "min": 32691,
+  "gz": 13019
+ },
+ "ed25519/noble-js": {
+  "min": 33603,
+  "gz": 13586
+ },
+ "ed448/noble-js": {
+  "min": 32128,
+  "gz": 12287
+ },
+ "ed25519/tweetnacl-js": {
+  "min": 33540,
+  "gz": 11322
+ },
+ "bls12381/noble-js": {
+  "min": 74383,
+  "gz": 26910
+ },
+ "bls12381-agg100/noble-js": {
+  "min": 74383,
+  "gz": 26910
+ },
+ "mldsa44/noble-js": {
+  "min": 23472,
+  "gz": 9216
+ },
+ "mldsa65/noble-js": {
+  "min": 23472,
+  "gz": 9217
+ },
+ "mldsa87/noble-js": {
+  "min": 23472,
+  "gz": 9216
+ },
+ "slhdsa-sha2-128s/noble-js": {
+  "min": 21616,
+  "gz": 8594
+ },
+ "slhdsa-sha2-128f/noble-js": {
+  "min": 21616,
+  "gz": 8594
+ },
+ "slhdsa-shake-128s/noble-js": {
+  "min": 20443,
+  "gz": 7898
+ },
+ "slhdsa-shake-128f/noble-js": {
+  "min": 20439,
+  "gz": 7896
+ },
+ "falcon512/noble-js": {
+  "min": 80962,
+  "gz": 27293
+ },
+ "falcon1024/noble-js": {
+  "min": 80966,
+  "gz": 27296
+ },
+ "falcon512-padded/noble-js": {
+  "min": 80976,
+  "gz": 27295
+ },
+ "falcon1024-padded/noble-js": {
+  "min": 80980,
+  "gz": 27298
+ },
+ "mldsa44/liboqs-wasm": {
+  "min": 63424,
+  "gz": 22969,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "mldsa65/liboqs-wasm": {
+  "min": 65269,
+  "gz": 23182,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "mldsa87/liboqs-wasm": {
+  "min": 65813,
+  "gz": 23306,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "slhdsa-sha2-128s/liboqs-wasm": {
+  "min": 95886,
+  "gz": 26871,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "slhdsa-sha2-128f/liboqs-wasm": {
+  "min": 95888,
+  "gz": 26871,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "slhdsa-shake-128s/liboqs-wasm": {
+  "min": 94987,
+  "gz": 26480,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "slhdsa-shake-128f/liboqs-wasm": {
+  "min": 94989,
+  "gz": 26481,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "falcon512/liboqs-wasm": {
+  "min": 140104,
+  "gz": 55534,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "falcon1024/liboqs-wasm": {
+  "min": 140269,
+  "gz": 55546,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "falcon512-padded/liboqs-wasm": {
+  "min": 140209,
+  "gz": 55631,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ },
+ "falcon1024-padded/liboqs-wasm": {
+  "min": 140373,
+  "gz": 55654,
+  "note": "prebuilt dist module (glue + embedded wasm), not re-minified"
+ }
+}

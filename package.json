@@ -1,0 +1,25 @@
+{
+  "name": "sigbench",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@chainsafe/blst": "^2.2.0",
+    "@noble/bls12-381": "^1.4.0",
+    "@noble/curves": "^2.4.0",
+    "@noble/hashes": "^2.4.0",
+    "@noble/post-quantum": "^0.7.1",
+    "@oqs/liboqs-js": "^0.15.1",
+    "esbuild": "^0.28.2",
+    "falcon-crypto": "^1.0.6",
+    "playwright": "^1.65.2",
+    "tweetnacl": "^1.0.3"
+  }
+}
